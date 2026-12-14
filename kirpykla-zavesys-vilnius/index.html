@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kirpykla Žavesys – Grožio salonas Vilniuje</title>
+<meta name="description" content="Kirpimai, dažymas, manikiūras ir veido priežiūra – registruokitės jums patogiu laiku.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --accent:#B0466B;
+  --accent-d:color-mix(in srgb,var(--accent) 72%,#000);
+  --accent-s:color-mix(in srgb,var(--accent) 9%,#fff);
+  --ink:#121417;--muted:#5d6470;--line:#e7e9ee;--alt:#f6f7f9;--r:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 "Manrope",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;padding-bottom:84px}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(40px,6.2vw,74px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:14px}
+h3{font-size:19px;font-weight:700}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.eyebrow{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;font:inherit;font-weight:700;padding:15px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn svg{width:19px;height:19px}
+.btn--ghost{background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.btn--ghost:hover{background:rgba(255,255,255,.22)}
+.btn--sm{padding:10px 18px;font-size:15px}
+.btn--light{background:#fff;color:var(--ink)}
+.btn--light:hover{background:#eceef1}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--line)}
+.top__in{display:flex;align-items:center;gap:28px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:18px;margin-right:auto;min-width:0}
+.brand__mark{flex:none;width:40px;height:40px;border-radius:12px;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:18px}
+.brand__name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;gap:26px;font-weight:600;font-size:15px;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:
+  radial-gradient(900px 520px at 88% -12%,color-mix(in srgb,var(--accent) 55%,#fff) 0%,transparent 62%),
+  radial-gradient(800px 480px at -8% 112%,color-mix(in srgb,var(--accent) 70%,#000) 0%,transparent 60%),
+  linear-gradient(135deg,var(--accent-d),color-mix(in srgb,var(--accent) 55%,#0d0f12))}
+.hero--img{background:linear-gradient(90deg,rgba(10,12,16,.84),rgba(10,12,16,.42)),var(--hero-img) center/cover}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero__in{position:relative;z-index:1;padding:104px 0 148px;max-width:800px}
+.kicker{display:inline-block;font-weight:700;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.14);padding:7px 14px;border-radius:999px;margin-bottom:22px}
+.lead{font-size:clamp(18px,2vw,21px);opacity:.93;margin:20px 0 34px;max-width:640px}
+.hero__cta{display:flex;flex-wrap:wrap;gap:12px}
+.rating{display:inline-flex;align-items:center;gap:10px;margin-top:34px;font-size:15px;opacity:.95}
+.rating:hover{opacity:1;text-decoration:underline}
+.stars{position:relative;display:inline-block;letter-spacing:2px;line-height:1;font-size:18px;color:rgba(255,255,255,.35)}
+.stars__fill{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#ffc94d}
+
+/* facts */
+.facts{position:relative;z-index:2;margin-top:-70px}
+.facts__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fact{background:#fff;border-radius:var(--r);padding:22px 24px;box-shadow:0 18px 40px rgba(18,20,23,.10);display:flex;gap:16px;align-items:flex-start}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--accent-s);color:var(--accent);display:grid;place-items:center}
+.fact small{display:block;color:var(--muted);font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.07em}
+.fact strong{font-size:16px;font-weight:700;line-height:1.4}
+
+/* sections */
+.section{padding:108px 0}
+.section--alt{background:var(--alt)}
+.section__head{max-width:660px;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;transition:box-shadow .2s,transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(18,20,23,.08);border-color:transparent}
+.card__num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--accent-s);color:var(--accent);font-weight:800;font-size:15px;margin-bottom:18px}
+.card p{color:var(--muted);margin-top:8px;font-size:16px}
+.about{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+.about p{color:var(--muted);font-size:18px}
+.why{list-style:none;display:grid;gap:14px}
+.why li{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;font-weight:700}
+.tick{flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center}
+.tick svg{width:17px;height:17px;stroke-width:3}
+.band{margin-top:56px;background:var(--ink);color:#fff;border-radius:28px;padding:40px 44px;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.band__score{display:flex;align-items:center;gap:20px}
+.band__num{font-size:64px;font-weight:800;line-height:1}
+.band .stars{font-size:22px}
+.band p{opacity:.8;font-size:15px;margin-top:6px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.clist{list-style:none;display:grid;gap:14px;margin:26px 0 34px}
+.clist li{display:flex;gap:14px;align-items:center;font-weight:600}
+.clist a:hover{color:var(--accent)}
+.hours h3{margin-bottom:10px}
+.hours table{width:100%;border-collapse:collapse;font-size:15.5px}
+.hours th{text-align:left;font-weight:600;color:var(--muted);padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td{text-align:right;font-weight:700;padding:9px 0;border-bottom:1px solid var(--line)}
+.hours tr.is-today th,.hours tr.is-today td{color:var(--accent)}
+.form{background:var(--alt);border-radius:24px;padding:32px;display:grid;gap:14px}
+.form label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.form input,.form textarea{font:inherit;font-size:16px;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;background:#fff;outline:none;resize:vertical}
+.form input:focus,.form textarea:focus{border-color:var(--accent)}
+.form .btn{justify-content:center}
+.form__note{background:var(--accent-s);color:var(--accent-d);border-radius:12px;padding:12px 14px;font-weight:600;font-size:14.5px}
+.map{display:block;width:100%;height:260px;border:0;border-radius:24px;margin-top:18px;background:var(--alt)}
+
+/* footer + demo bar */
+.foot{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+.foot__in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.demobar{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#111317;color:#fff;box-shadow:0 -8px 30px rgba(0,0,0,.22)}
+.demobar__in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:10px 0}
+.demobar p{font-size:14.5px;opacity:.94}
+.tag{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:6px;margin-right:10px;vertical-align:1px}
+
+@media(max-width:960px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){
+  .nav{display:none}
+  .facts__grid,.about,.contact{grid-template-columns:1fr}
+  .about,.contact{gap:36px}
+  .section{padding:80px 0}
+  .hero__in{padding:76px 0 130px}
+}
+@media(max-width:620px){
+  body{padding-bottom:76px}
+  .grid{grid-template-columns:1fr}
+  .demobar__in{gap:10px;min-height:60px}
+  .demobar p{font-size:13px;line-height:1.35}
+  .demobar__more{display:none}
+  .demobar .btn{padding:9px 14px;font-size:13.5px;flex:none}
+  .band{padding:32px 26px}
+  .top .btn--sm span{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a href="#" class="brand"><span class="brand__mark">K</span><span class="brand__name">Kirpykla Žavesys</span></a>
+    <nav class="nav">
+      <a href="#paslaugos">Paslaugos</a>
+      <a href="#apie">Apie mus</a>
+      <a href="#kontaktai">Kontaktai</a>
+    </nav>
+<a class="btn btn--sm" href="tel:+37060000000"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Skambinti</span></a>  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap"><div class="hero__in">
+    <p class="kicker">Grožio salonas Vilniuje</p>
+    <h1>Kirpykla Žavesys</h1>
+    <p class="lead">Kirpimai, dažymas, manikiūras ir veido priežiūra – registruokitės jums patogiu laiku.</p>
+    <div class="hero__cta">
+      <a class="btn btn--light" href="#kontaktai">Registruotis vizitui</a>
+<a class="btn btn--ghost" href="tel:+37060000000">+370 600 00000</a>    </div>
+  </div></div>
+</section>
+
+<section class="facts">
+  <div class="wrap facts__grid">
+    <div class="fact">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+      <div><small>Adresas</small><strong>Pavyzdžio g. 1, 01100 Vilnius</strong></div>
+    </div>
+    <div class="fact">
+      <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+      <div><small>Darbo laikas</small><strong id="today-hours">Susitarus telefonu</strong></div>
+    </div>
+    <div class="fact">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+      <div><small>Telefonas</small><strong><a href="tel:+37060000000">+370 600 00000</a></strong></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="paslaugos">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Paslaugos</p>
+      <h2>Ką galime jums pasiūlyti</h2>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <span class="card__num">01</span>
+        <h3>Kirpimai</h3>
+        <p>Moteriški, vyriški ir vaikiški kirpimai, pritaikyti jūsų veido formai ir stiliui.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">02</span>
+        <h3>Plaukų dažymas</h3>
+        <p>Vienos spalvos dažymas, sruogelės, balayage ir spalvos korekcija.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">03</span>
+        <h3>Šukuosenos</h3>
+        <p>Proginės ir vestuvinės šukuosenos, kad atrodytumėte nepriekaištingai.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">04</span>
+        <h3>Manikiūras ir pedikiūras</h3>
+        <p>Klasikinis ir gelinis manikiūras, pedikiūras ir nagų priežiūra.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">05</span>
+        <h3>Veido procedūros</h3>
+        <p>Valymas, drėkinimas ir atjauninančios procedūros pagal odos tipą.</p>
+      </article>
+      <article class="card">
+        <span class="card__num">06</span>
+        <h3>Antakiai ir blakstienos</h3>
+        <p>Formavimas, dažymas, laminavimas ir blakstienų priauginimas.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="apie">
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <p class="eyebrow">Apie mus</p>
+        <h2>Kodėl klientai renkasi mus</h2>
+        <p>Kirpykla Žavesys – jauki vieta Vilniuje, kur kiekvienam klientui skiriame laiko ir dėmesio. Dirbame su profesionaliomis priemonėmis, sekame naujausias tendencijas ir visada patariame, kas jums tiks geriausiai.</p>
+      </div>
+      <ul class="why">
+<li><span class="tick"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Patyrę ir dėmesingi meistrai</li><li><span class="tick"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Profesionalios priemonės</li><li><span class="tick"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></span>Registracija jums patogiu laiku</li>      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kontaktai">
+  <div class="wrap contact">
+    <div>
+      <p class="eyebrow">Kontaktai</p>
+      <h2>Susisiekite su mumis</h2>
+      <ul class="clist">
+<li><span class="ic"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><a href="tel:+37060000000">+370 600 00000</a></li><li><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><a href="mailto:adrijus.stirbys@gmail.com">adrijus.stirbys@gmail.com</a></li><li><span class="ic"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Pavyzdžio g. 1, 01100 Vilnius</li>      </ul>
+    </div>
+    <div>
+      <form class="form" id="forma">
+        <h3>Parašykite mums</h3>
+        <label>Vardas<input name="vardas" required autocomplete="name"></label>
+        <label>Telefonas arba el. paštas<input name="kontaktas" required></label>
+        <label>Žinutė<textarea name="zinute" rows="4"></textarea></label>
+        <button class="btn" type="submit">Siųsti užklausą</button>
+        <p class="form__note" hidden>Tai demonstracinė versija – tikroje svetainėje ši užklausa iškart atkeliautų į jūsų el. paštą.</p>
+      </form>
+<iframe class="map" src="https://maps.google.com/maps?q=Kirpykla%20%C5%BDavesys%2C%20Pavyzd%C5%BEio%20g.%201%2C%2001100%20Vilnius&amp;output=embed" loading="lazy" title="Žemėlapis" referrerpolicy="no-referrer-when-downgrade"></iframe>    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span>© 2026 Kirpykla Žavesys</span>
+    <span>Kontaktai – iš viešai skelbiamos informacijos.</span>
+  </div>
+</footer>
+
+<div class="demobar">
+  <div class="wrap demobar__in">
+    <p><span class="tag">Demo</span>Svetainės pavyzdį paruošė Sitera.<span class="demobar__more"> Tikroje svetainėje – jūsų nuotraukos, tekstai ir kainos.</span></p>
+    <a class="btn btn--light btn--sm" href="https://sitera-b0d.pages.dev/uzsakymas?dydis=vienas&amp;verslas=Kirpykla+%C5%BDavesys&amp;demo=https%3A%2F%2Fdeal7.github.io%2Fdemos%2Fkirpykla-zavesys-vilnius%2F&amp;utm_source=email&amp;utm_medium=outreach&amp;utm_campaign=demo&amp;utm_content=kirpykla-zavesys-vilnius" target="_blank" rel="noopener">Noriu tokios svetainės</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var rows=document.querySelectorAll('.hours tr');
+  if(rows.length===7){
+    var i=(new Date().getDay()+6)%7; rows[i].classList.add('is-today');
+    var t=document.getElementById('today-hours'); if(t){t.textContent=rows[i].querySelector('td').textContent;}
+  }
+  var f=document.getElementById('forma');
+  if(f){f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.form__note').hidden=false;});}
+})();
+</script>
+</body>
+</html>
